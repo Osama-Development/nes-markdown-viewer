@@ -1,0 +1,9 @@
+name: Test Runner Availability
+on: workflow_dispatch
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check runner response
+        run: echo "Runner is working properly at $(date)"
